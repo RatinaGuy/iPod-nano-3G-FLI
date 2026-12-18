@@ -73,3 +73,14 @@ The development workflow includes:
 
 - Git and GitHub for source control.
 - C and embedded
+
+# Useful sources
+
+https://github.com/giek2000/Nano3Rockbox - original Rockbox support for iPod Nano 3G
+
+https://freemyipod.org/wiki/Nano_3G - overview of iPod Nano 3G
+
+
+# Credits
+
+Huge thanks to giek2000 who built RockBox support for iPod Nano 3G. Without him this project would have been unbearably hard to accomplish.
